@@ -78,7 +78,7 @@
 
 ---
 
-## 4. Cài đặt Windows từ USB boot (Chi tiết và các trường hợp có thể xảy ra)
+## 4. Cài đặt Windows từ USB boot:
 
 1. **Khởi động từ USB**:
 
@@ -122,6 +122,17 @@
 
   - Đảm bảo USB boot được tạo đúng cách và không bị lỗi.
   - Tải driver từ trang web của nhà sản xuất và cài đặt thủ công.
+
+- **Lỗi không nhận đĩa cứng trên máy tính dùng CPU Intel thế hệ 11**:
+
+  - Nguyên nhân: Intel thế hệ 11 yêu cầu driver Intel Rapid Storage Technology (IRST) để nhận diện ổ cứng.
+  - Cách xử lý:
+    1. Tải driver IRST từ trang web chính thức của Intel hoặc nhà sản xuất máy tính.
+    2. Giải nén file driver vào một thư mục trên USB boot hoặc một USB khác.
+    3. Khi đến bước chọn ổ đĩa trong quá trình cài đặt Windows, nhấn **Load Driver**.
+    4. Duyệt đến thư mục chứa driver IRST và chọn driver phù hợp.
+    5. Sau khi driver được tải, ổ cứng sẽ hiển thị để tiếp tục cài đặt.
+  - Tham khảo video hướng dẫn chi tiết: [Khắc phục lỗi không nhận đĩa cứng trên Intel thế hệ 11](https://www.youtube.com/watch?v=KWxsvTUImf8).
 
 - **Máy tính tự khởi động lại liên tục**:
 
